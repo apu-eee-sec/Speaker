@@ -1,0 +1,2 @@
+sdk版本：AC695N_soundbox_sdk_release_3.1.2
+
